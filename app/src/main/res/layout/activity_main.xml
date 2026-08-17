@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/layoutLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitStart"
+        android:src="@drawable/ic_shield_logo"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Control escolar"
+        android:textSize="70sp"
+        android:fontFamily="@font/anton"
+        android:textColor="#484848"
+        android:includeFontPadding="false"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/layoutLogo"
+        app:layout_constraintStart_toStartOf="@id/layoutLogo"
+        app:layout_constraintEnd_toStartOf="@id/cardPhoneMockup" />
+
+    <TextView
+        android:id="@+id/tvMainTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="PREPAHID"
+        android:textSize="69sp"
+        android:fontFamily="@font/anton"
+        android:textColor="#4B4FC4"
+        android:includeFontPadding="false"
+        android:layout_marginTop="-35dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
+        app:layout_constraintStart_toStartOf="@id/layoutLogo"
+        app:layout_constraintEnd_toStartOf="@id/cardPhoneMockup" />
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="El sistema que te permite calificar, gestionar y administrar en un solo lugar"
+        android:textSize="22sp"
+        android:fontFamily="@font/antic"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:includeFontPadding="false"
+        android:layout_marginTop="-8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvMainTitle"
+        app:layout_constraintStart_toStartOf="@id/layoutLogo"
+        app:layout_constraintEnd_toStartOf="@id/cardPhoneMockup" />
+
+    <LinearLayout
+        android:id="@+id/layoutFeatures"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="28dp"
+        app:layout_constraintTop_toBottomOf="@id/tvDescription"
+        app:layout_constraintStart_toStartOf="@id/layoutLogo"
+        app:layout_constraintEnd_toStartOf="@id/cardPhoneMockup">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:src="@drawable/iconos_features"
+            android:scaleType="fitStart"
+            android:contentDescription="@null" />
+
+    </LinearLayout>
+
+    <!-- RECUADRO ORIGINAL DE SEGURIDAD (sin cambios) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_security_box"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:layout_marginTop="36dp"
+        app:layout_constraintTop_toBottomOf="@id/layoutFeatures"
+        app:layout_constraintStart_toStartOf="@id/layoutLogo"
+        app:layout_constraintEnd_toStartOf="@id/cardPhoneMockup">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" • Seguridad • Confiable • Siempre disponible"
+            android:textSize="18sp"
+            android:textColor="#1E56A0"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/cardPhoneMockup"
+        android:layout_width="479dp"
+        android:layout_height="0dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ciruclos"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="0dp"
+        android:contentDescription="@null" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

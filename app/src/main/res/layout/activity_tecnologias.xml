@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Fondo de círculos -->
+    <ImageView
+        android:id="@+id/ivCirclesBackground"
+        android:layout_width="479dp"
+        android:layout_height="0dp"
+        android:scaleType="fitEnd"
+        android:src="@drawable/circ"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- LOGO -->
+    <ImageView
+        android:id="@+id/layoutLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="30dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitStart"
+        android:src="@drawable/ic_shield_logo"
+        android:contentDescription="@null"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- TÍTULOS -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/anton"
+        android:includeFontPadding="false"
+        android:text="TECNOLOGÍAS"
+        android:textColor="#4B4FC4"
+        android:textSize="70sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutLogo" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="-35dp"
+        android:fontFamily="@font/anton"
+        android:includeFontPadding="false"
+        android:text="UTILIZADAS"
+        android:textColor="#484848"
+        android:textSize="69sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <!-- DESCRIPCIÓN -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="-8dp"
+        android:fontFamily="@font/antic"
+        android:textStyle="bold"
+        android:includeFontPadding="false"
+        android:text="Herramientas modernas y confiables que hacen posible\nuna plataforma segura, rápida y escalable."
+        android:textColor="#333333"
+        android:textSize="22sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle" />
+
+    <!-- LÍNEA AZUL DEBAJO DE LA DESCRIPCIÓN -->
+    <View
+        android:id="@+id/viewDivider"
+        android:layout_width="40dp"
+        android:layout_height="3dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="10dp"
+        android:background="#4B4FC4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDescription" />
+
+    <!-- TARJETA 1: REACT -->
+    <LinearLayout
+        android:id="@+id/cardReact"
+        android:layout_width="280dp"
+        android:layout_height="165dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/bg_card_benefit"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewDivider">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/react"
+            android:contentDescription="@null" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/anton"
+                android:includeFontPadding="false"
+                android:text="REACT"
+                android:textColor="#61DAFB"
+                android:textSize="32sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:textStyle="bold"
+                android:includeFontPadding="false"
+                android:text="Biblioteca de JS para interfaces dinámicas."
+                android:textColor="#222222"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- TARJETA 2: SUPABASE -->
+    <LinearLayout
+        android:id="@+id/cardSupabase"
+        android:layout_width="280dp"
+        android:layout_height="165dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/bg_card_benefit"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintStart_toEndOf="@id/cardReact"
+        app:layout_constraintTop_toTopOf="@id/cardReact">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/supabase"
+            android:contentDescription="@null" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/anton"
+                android:includeFontPadding="false"
+                android:text="SUPABASE"
+                android:textColor="#3ECF8E"
+                android:textSize="30sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:textStyle="bold"
+                android:includeFontPadding="false"
+                android:text="Base de datos y autenticación en tiempo real."
+                android:textColor="#222222"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- TARJETA 3: LARAVEL -->
+    <LinearLayout
+        android:id="@+id/cardLaravel"
+        android:layout_width="280dp"
+        android:layout_height="165dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/bg_card_benefit"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        app:layout_constraintStart_toEndOf="@id/cardSupabase"
+        app:layout_constraintTop_toTopOf="@id/cardReact">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/larabel"
+            android:contentDescription="@null" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/anton"
+                android:includeFontPadding="false"
+                android:text="LARAVEL"
+                android:textColor="#FF2D20"
+                android:textSize="32sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:textStyle="bold"
+                android:includeFontPadding="false"
+                android:text="Framework backend para APIs escalables."
+                android:textColor="#222222"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
