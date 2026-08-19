@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace = "com.example.studiatvv"
-    compileSdk = 37
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.example.studiatvv"
-        minSdk = 33
-        targetSdk = 36
+        minSdk = 21
+        targetSdk = 34
         versionCode = 1
         versionName = "1.0"
     }
@@ -21,14 +21,14 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
     }
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.leanback)
+    implementation("androidx.core:core-ktx:1.12.0")
+    implementation("androidx.leanback:leanback:1.0.0")
     implementation(libs.glide)
-    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 }

@@ -75,7 +75,7 @@
         android:layout_marginTop="4dp"
         android:layout_marginEnd="48dp"
         android:fontFamily="@font/inter"
-        android:text="Descubre las herramientas diseñadas para facilitar la gestión académica"
+        android:text="Descubre las herramientas para docentes y alumnos"
         android:textColor="#555555"
         android:textSize="17sp"
         app:layout_constraintStart_toStartOf="parent"
@@ -96,7 +96,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvSubtitle">
 
-        <!-- Ítem 1 -->
+        <!-- Ítem 1 (Primera captura - Izquierda) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -120,7 +120,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/inter"
-                    android:text="Gestión y entrega de trabajos"
+                    android:text="Gestión de parciales y criterios"
                     android:textColor="#4B4FC4"
                     android:textSize="18sp"
                     android:textStyle="bold" />
@@ -130,7 +130,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
                     android:fontFamily="@font/inter"
-                    android:text="Entrega tus trabajos de forma rápida y organizada"
+                    android:text="Configura ponderaciones y administra los grupos académicos"
                     android:textColor="#222222"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -144,7 +144,7 @@
             android:layout_marginBottom="14dp"
             android:background="#E2E6F0" />
 
-        <!-- Ítem 2 -->
+        <!-- Ítem 2 (Segunda captura - En medio) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -168,7 +168,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/inter"
-                    android:text="Calificaciones al instante"
+                    android:text="Detalle y entrega de actividades"
                     android:textColor="#4B4FC4"
                     android:textSize="18sp"
                     android:textStyle="bold" />
@@ -178,7 +178,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
                     android:fontFamily="@font/inter"
-                    android:text="Entrega tus trabajos de forma rápida y organizada"
+                    android:text="Consulta instrucciones, archivos adjuntos y estatus de calificación"
                     android:textColor="#222222"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -192,7 +192,7 @@
             android:layout_marginBottom="14dp"
             android:background="#E2E6F0" />
 
-        <!-- Ítem 3 -->
+        <!-- Ítem 3 (Tercera captura - Derecha) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -216,7 +216,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/inter"
-                    android:text="Asistencia y seguimiento"
+                    android:text="Portal de asignaturas y tareas"
                     android:textColor="#4B4FC4"
                     android:textSize="18sp"
                     android:textStyle="bold" />
@@ -226,7 +226,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
                     android:fontFamily="@font/inter"
-                    android:text="Entrega tus trabajos de forma rápida y organizada"
+                    android:text="Explora temarios, fechas límite y el avance de tus materias"
                     android:textColor="#222222"
                     android:textSize="14sp"
                     android:textStyle="bold" />
